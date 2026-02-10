@@ -13,9 +13,12 @@
 
 ### Backend & Tools
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
+
 ## 📈 My Recent Activity
+- ⚡ **Currently building:** [FastAPI CRUD Service](https://github.com/liamatux/FastAPI-project) — Learning REST API, Pydantic validation, and in-memory databases.
 - 🚀 Refreshed Python basics with a [10-task warmup project](https://github.com/liamatux/python-basics-refresh).
 
 

@@ -21,7 +21,7 @@
 - 🚀 **Currently building:** [FastAPI CRUD Service](https://github.com/liamatux/FastAPI-project)
     - *Focus:* Advanced Pydantic validation, Nested Models, and API Routing.
 - ✅ **Completed:** [Python 10-Task Warmup](https://github.com/liamatux/python-basics-refresh)
-    - *Result:* Refreshed core logic, data structures, and OOP basics in 3 days.
+    - *Result:* Refreshed core logic, data structures, and OOP basics.
 
 ## 📫 How to reach me:
 📧 **Email:** liamatux26@gmail.com

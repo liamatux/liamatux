@@ -1,26 +1,28 @@
 # Hi there, I'm Rashad Gasimzada! 👋
 
 ## 👨‍💻 About Me
-- 🐍 I'm currently refreshing my **Python** skills and diving deeper into backend development.
-- 📚 I love learning new technologies and building practical tools.
+- 🐍 **Python Backend Developer** in the making.
+- ⚡ Currently intensive learning **FastAPI** ecosystem: Pydantic v2, Asynchronous programming, and RESTful architecture.
+- 🏗️ Focused on building scalable and type-safe backend services.
 
 ## 🛠 Tech Stack
 
-### Languages & Frontend
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend & Tools
+### Languages & Backend
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
+### Tools & Frontend
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 ## 📈 My Recent Activity
-- ⚡ **Currently building:** [FastAPI CRUD Service](https://github.com/liamatux/FastAPI-project) — Learning REST API, Pydantic validation, and in-memory databases.
-- 🚀 Refreshed Python basics with a [10-task warmup project](https://github.com/liamatux/python-basics-refresh).
-
+- 🚀 **Currently building:** [FastAPI CRUD Service](https://github.com/liamatux/FastAPI-project)
+    - *Focus:* Advanced Pydantic validation, Nested Models, and API Routing.
+- ✅ **Completed:** [Python 10-Task Warmup](https://github.com/liamatux/python-basics-refresh)
+    - *Result:* Refreshed core logic, data structures, and OOP basics in 3 days.
 
 ## 📫 How to reach me:
-liamatux26@gmail.com
+📧 **Email:** liamatux26@gmail.com
+📍 **Location:** Baku, Azerbaijan
